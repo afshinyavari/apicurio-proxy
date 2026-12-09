@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/openjdk-21-runtime:1.24-3.1791779558@sha256:856ee6542b8fdf09a065fd5439309fc3f3c821fb8efac48aa6191c93635dd907
+FROM registry.access.redhat.com/ubi9/openjdk-21-runtime:1.24-6@sha256:1b6aaa0c6a87d0edf75abdb4f57f52d49b3cd2a82bc23578323bec3c51aac1fe
 WORKDIR /deployments
 COPY target/quarkus-app/lib/ lib/
 COPY target/quarkus-app/*.jar ./
